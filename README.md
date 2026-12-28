@@ -33,8 +33,8 @@ Learning project – Cloud Computing / DevOps
 
 
 Python code
-import ipaddress
 
+import ipaddress
 subnets = [
     "10.128.12.0/26",
     "10.128.0.0/22",
